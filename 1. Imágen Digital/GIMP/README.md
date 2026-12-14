@@ -18,7 +18,9 @@ Este programa tiene diferentes utilidades, entre las que destacan:
 Justo debajo podemos ver una imagen de la interfaz de GIMP que utilizamos en clase.
 
 <p align="center">
-<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/c982a127-3464-4e88-b7a7-d2b6ce1cf4d7" />
+<img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/c982a127-3464-4e88-b7a7-d2b6ce1cf4d7" />
 </p>
+
+Autor: The GIMP Team → Licencia CC BY-SA 4.0
 
 Las herramientas que vayamos utilizando en las distintas prácticas las explicaré más adelante, en sus correspondientes carpetas, indicando para qué sirve cada una y cómo se utiliza.
